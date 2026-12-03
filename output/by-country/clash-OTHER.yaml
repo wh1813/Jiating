@@ -5,19 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vless
-  server: 188.114.97.1
+  type: vmess
+  server: sg-vm.5577472.xyz
   port: 443
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: 367d1b1c-65b0-4b6c-a969-6eabc66e5824
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: orc.a56.me
+  servername: sg-vm.5577472.xyz
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /vmess-argo
     headers:
-      Host: orc.a56.me
+      Host: sg-vm.5577472.xyz
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
   server: 104.16.10.72
@@ -34,21 +36,7 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 8.47.69.0
-  port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
-  network: ws
-  ws-opts:
-    path: /vl-53580685
-    headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
-- name: 🌐 其他地区 (Other) 04 - xiaohe
-  type: vless
-  server: 104.16.111.202
+  server: 104.16.10.2
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -57,12 +45,26 @@ proxies:
   servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /tyxyws
+    path: /tyxyws#telegram--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI
     headers:
       Host: jp3.yohototo.top
+- name: 🌐 其他地区 (Other) 04 - xiaohe
+  type: vless
+  server: 104.18.32.47
+  port: 443
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: sinavm2.soft10.ir
+  network: ws
+  ws-opts:
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    headers:
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 05 - xiaohe
   type: vless
-  server: 104.17.50.53
+  server: 104.21.219.160
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -76,35 +78,19 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 06 - xiaohe
   type: vless
-  server: 172.64.155.209
+  server: 104.16.10.2
   port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /tyxyws
     headers:
-      Host: sinavm2.soft10.ir
+      Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 07 - xiaohe
-  type: vmess
-  server: 104.21.91.53
-  port: 8443
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: v2ray1.dozapp.xyz
-  network: ws
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
-- name: 🌐 其他地区 (Other) 08 - xiaohe
   type: vless
   server: 172.64.190.13
   port: 443
@@ -130,7 +116,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - xiaohe
   - 🌐 其他地区 (Other) 06 - xiaohe
   - 🌐 其他地区 (Other) 07 - xiaohe
-  - 🌐 其他地区 (Other) 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -143,6 +128,5 @@ proxy-groups:
   - 🌐 其他地区 (Other) 05 - xiaohe
   - 🌐 其他地区 (Other) 06 - xiaohe
   - 🌐 其他地区 (Other) 07 - xiaohe
-  - 🌐 其他地区 (Other) 08 - xiaohe
 rules:
 - MATCH,PROXIES
